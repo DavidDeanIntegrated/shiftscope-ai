@@ -1,10 +1,10 @@
-# ShiftScope AI (v1)
+# ShiftScope AI
 
-A static, dependency-free directory of AI tools for emergency medicine, plus a stub for the weekly "What's new in ED AI" newsletter.
+A static, dependency-free directory of AI tools for emergency medicine, with a searchable clinical workflow index, side-by-side tool comparisons, and the weekly "What's new in ED AI" newsletter. Directory filters and comparison selections can be shared by copying the URL.
 
 ## Run locally
 ```bash
-cd /workspace/shiftscope
+cd shiftscope-ai
 node build.mjs                                     # builds to dist/
 python3 -m http.server 4321 --directory dist       # open http://localhost:4321
 node scripts/check-links.mjs                       # checks every internal link
@@ -18,12 +18,13 @@ Needs Node 18+ only. There are no npm dependencies.
 - `src/assets/` holds the CSS, JS and favicon.
 - The build fails if any tool has a non-null `physician_review` or `ratings`. That guard stops placeholder scores from shipping. When a real review exists, change the guard and the template together.
 
-## Deploy (not done yet, needs the owner)
+## Deploy
 - **GitHub Pages:** `.github/workflows/deploy.yml` builds with `BASE=/shiftscope-ai/` and publishes `dist/` to the `gh-pages` branch. Pages source: Deploy from a branch → `gh-pages` / root. Live at https://daviddeanintegrated.github.io/shiftscope-ai/.
 - **Cloudflare Pages or Netlify:** build command `node build.mjs`, output directory `dist`.
 - Set `SITE_URL=https://yourdomain` at build time to get canonical URLs and an absolute sitemap.
 
-## Stubs to replace
-- Newsletter forms (`data-stub`) do nothing. Swap in the provider's embed or form action.
-- The submit form is a stub. Swap in Tally, Google Forms, Netlify Forms or Formspree.
-- The sponsor contact address isn't set.
+## Editorial and subscription links
+
+- The newsletter uses the existing beehiiv embed and a direct subscription link.
+- Tool suggestions and corrections open a draft public GitHub issue. Readers review it on GitHub before posting.
+- The sponsorship page labels available placements. A private sponsor contact address is still pending.
