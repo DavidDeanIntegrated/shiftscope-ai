@@ -1,16 +1,13 @@
 <h1>Submit a tool or correction</h1>
-<p class="lede">Know an AI tool emergency clinicians should know about, or spot an error in a listing? Tell us.</p>
-<form class="stub-form" data-stub="true" onsubmit="return false">
-  <p class="stub-note" role="note">Demo form: not connected yet, so nothing is sent or stored.</p>
-  <label>Tool name <input name="tool" required></label>
-  <label>Website <input name="url" type="url" placeholder="https://"></label>
-  <label>Category
-    <select name="category"><option>AI scribes &amp; documentation</option><option>Clinical Q&amp;A &amp; decision support</option><option>ECG &amp; cardiac AI</option><option>Imaging triage</option><option>POCUS AI</option><option>Neuro &amp; EEG</option><option>Sepsis, triage &amp; early warning</option><option>Discharge &amp; patient follow-up</option><option>Other</option></select></label>
-  <label>I am a…
-    <select name="role"><option>Emergency clinician</option><option>Vendor / employee of the vendor</option><option>Other</option></select></label>
-  <label>What should we know? (sources welcome) <textarea name="notes" rows="5"></textarea></label>
-  <label>Your email (optional) <input name="email" type="email"></label>
-  <p class="small">Vendors: submitting a tool is free and doesn't affect its review. Please don't include patient information.</p>
-  <button type="submit">Submit</button>
-  <p class="form-msg" aria-live="polite"></p>
-</form>
+<p class="lede">Help other emergency clinicians find useful software and keep the directory accurate.</p>
+<p class="submission-note">Submissions open in the public ShiftScope AI issue tracker. A GitHub account is required to post. Include public sources and leave out patient information, personal contact details and confidential institutional material.</p>
+<section class="submission-option">
+  <h2>Suggest a tool</h2>
+  <p>Include the product name, vendor website and the ED workflow it supports. Vendors can submit a listing for free. A submission does not affect its review.</p>
+  <a class="button primary" href="https://github.com/DavidDeanIntegrated/shiftscope-ai/issues/new?title=Tool%20suggestion%3A%20&amp;body=Tool%20name%3A%0AVendor%20website%3A%0AED%20workflow%3A%0APublic%20sources%3A">Suggest a tool on GitHub</a>
+</section>
+<section class="submission-option">
+  <h2>Correct a listing or add a study</h2>
+  <p>Link to the listing, identify the detail that needs updating and include a source that readers can check.</p>
+  <a class="button" href="https://github.com/DavidDeanIntegrated/shiftscope-ai/issues/new?title=Listing%20correction%3A%20&amp;body=Listing%20URL%3A%0ACorrection%20or%20study%3A%0APublic%20source%3A">Open a correction on GitHub</a>
+</section>
