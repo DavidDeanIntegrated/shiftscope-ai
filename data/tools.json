@@ -190,10 +190,12 @@
       "https://www.heidihealth.com/legal/referral-program-terms-and-conditions",
       "https://www.heidihealth.com/en-us/blog/heidi-ii-is-here",
       "https://www.prnewswire.com/apac/news-releases/heidi-ii-puts-agents-to-work-on-visit-admin-giving-clinicians-more-time-with-patients-302891464.html",
-      "https://www.fiercehealthcare.com/ai-and-machine-learning/heidi-launches-new-platform-tackle-administrative-work-ai-agents"
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/heidi-launches-new-platform-tackle-administrative-work-ai-agents",
+      "https://www.heidihealth.com/en-us/blog/changes-to-our-team-at-heidi",
+      "https://www.mobihealthnews.com/news/heidi-health-announces-18-reduction-global-workforce"
     ],
-    "notes": "Heidi runs a public referral program (USD $25 to $50 per paid referral, capped at 10 per month). Any ShiftScope referral link must be disclosed. Heidi II's agent workflows (ward-round pre-charting, referrals, recalls) are built around clinic and inpatient admin rather than ED shifts.",
-    "last_verified": "2026-11-23",
+    "notes": "Heidi runs a public referral program (USD $25 to $50 per paid referral, capped at 10 per month). Any ShiftScope referral link must be disclosed. Heidi II's agent workflows (ward-round pre-charting, referrals, recalls) are built around clinic and inpatient admin rather than ED shifts. In early November 2026 (reported Nov 6) Heidi cut about 18% of its global workforce (108 of about 600 employees, per MobiHealthNews) to refocus investment, weeks after its September raise; the CEO says it supports three million patient interactions a week.",
+    "last_verified": "2026-11-30",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -333,17 +335,26 @@
     "fda_status": "None found (documentation tool)",
     "ed_specific_vendor_claims": [
       "Vendor lists emergency settings among supported care settings",
-      "KLAS ROI validation report (announced Nov 3, 2026) on Memorial Hermann's ED: about $37,500 more annual productivity per ED physician, 1.3% more wRVUs per encounter and 1.7 more visits per 10-hour shift vs non-users, after a 15-month pilot with about 100 ED physicians (vendor-announced; KLAS interviews of health-system-measured data, not a peer-reviewed study)"
+      "KLAS ROI validation report (announced Nov 3, 2026) on Memorial Hermann's ED: about $37,500 more annual productivity per ED physician, 1.3% more wRVUs per encounter and 1.7 more visits per 10-hour shift vs non-users, after a 15-month pilot with about 100 ED physicians (vendor-announced; KLAS interviews of health-system-measured data, not a peer-reviewed study)",
+      "Memorial Hermann reports Ambience is live in all of its emergency departments; its physician-organization CEO (an EM physician) says it separates speakers (EMS report, family) in a loud room, can carry a plan updated with results into the note, and prompts for critical care documentation (HCI interview, Nov 24, 2026; health-system account, not a study)"
     ],
-    "studies": [],
+    "studies": [
+      {
+        "title": "Malveaux et al., pilot survey of clinicians using Ambience in two Houston Methodist EDs (BMC Research Notes, Nov 20, 2026; 23 clinicians, 34 responses). All responses reported high satisfaction; 16 of 18 responses from clinicians with human-scribe experience used both together; accuracy limitations (10/34) and workflow friction (6/34) were recurring concerns. Small, positively framed survey",
+        "url": "https://link.springer.com/article/10.1186/s13104-026-08116-7"
+      }
+    ],
     "sources": [
       "https://www.ambiencehealthcare.com/",
       "https://www.ambiencehealthcare.com/blog/ambience-healthcare-joins-epic-toolbox-unlocking-advanced-ai-functionality-within-haiku-for-epic-customers",
       "https://www.ambiencehealthcare.com/blog/ambience-healthcare-s-ai-platform-surpasses-clinician-performance-by-27-in-medical-coding-powered-by-new-openai-breakthrough",
-      "https://www.ambiencehealthcare.com/blog/new-klas-research-report-shows-clinical-and-financial-impact-of-ambience-healthcare-at-memorial-hermann"
+      "https://www.ambiencehealthcare.com/blog/new-klas-research-report-shows-clinical-and-financial-impact-of-ambience-healthcare-at-memorial-hermann",
+      "https://www.hcinnovationgroup.com/analytics-ai/generative-ai/article/55421410/ambient-scribes-making-inroads-in-the-emergency-department",
+      "https://www.healthcarefinancenews.com/news/memorial-hermann-reports-productivity-gains-ai-documentation",
+      "https://link.springer.com/article/10.1186/s13104-026-08116-7"
     ],
-    "notes": "Cleveland Clinic's announced 2025 rollout was for ambulatory providers, not the ED. Memorial Hermann expanded Ambience to 560+ clinicians across ambulatory care and emergency medicine after its ED pilot.",
-    "last_verified": "2026-11-09",
+    "notes": "Cleveland Clinic's announced 2025 rollout was for ambulatory providers, not the ED. Memorial Hermann expanded Ambience to 560+ clinicians across ambulatory care and emergency medicine after its ED pilot and plans a head-to-head against Epic's own AI Charting (Chart with Art). The $37,500 KLAS figure is gross productivity value before software costs and was not adjusted for acuity, staffing or tenure (Ambience, via Healthcare Finance News). Independent-contractor ED physicians at Memorial Hermann pay their own scribe fee.",
+    "last_verified": "2026-11-30",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -1032,7 +1043,8 @@
     "category": "imaging-triage",
     "tagline": "Enterprise radiology AI platform; its CARE foundation model is cleared for multi-condition CT triage.",
     "features": [
-      "Comprehensive body-CT triage of acute findings in one workflow (CARE)",
+      "CARE Multi-triage CT Body (K252970): flags 11 findings on contrast or non-contrast chest/abdomen/pelvis CT in patients 18+: diverticulitis, abdominal-pelvic abscess, appendicitis, intestinal ischemia/pneumatosis, obstructive renal stone, small and large bowel obstruction, spleen, liver and kidney injury, pelvic fracture",
+      "CARE Multi-Triage CT (K253578): pneumothorax, pericardial effusion, large aortic aneurysm, shoulder fracture/dislocation",
       "Earlier BriefCase clearances incl. ICH and PE",
       "Delivered via Aidoc aiOS with performance monitoring"
     ],
@@ -1041,19 +1053,23 @@
     ],
     "pricing": "Not publicly stated (enterprise)",
     "hipaa_baa": "Unknown",
-    "fda_status": "FDA 510(k) K253578 (Feb 26, 2026): CARE Multi-Triage CT for pneumothorax, pericardial effusion, large aortic aneurysm, shoulder fracture/dislocation; earlier BriefCase clearances incl. K190072 (ICH, PE), K201020 (incidental PE)",
+    "fda_status": "FDA 510(k) K252970 (Jan 7, 2026): BriefCase-Triage CARE Multi-triage CT Body, 11 indications, Class II, product codes QAS/QFM; K253578 (Feb 26, 2026): CARE Multi-Triage CT for pneumothorax, pericardial effusion, large aortic aneurysm, shoulder fracture/dislocation; earlier BriefCase clearances incl. K190072 (ICH, PE), K201020 (incidental PE)",
     "ed_specific_vendor_claims": [
-      "Positioned as a 'safety net' for ED crowding and imaging backlogs"
+      "Positioned as a 'safety net' for ED crowding and imaging backlogs",
+      "Germany's largest teleradiology network (reif & möller; 140+ hospitals, an estimated 90%+ emergency work) will start a test phase of the CARE abdomen and chest CT triage (15 indications) in December 2026, the first commercial European deployment (Aidoc, Nov 25, 2026)"
     ],
     "studies": [],
     "sources": [
       "https://www.aidoc.com/about/news/aidoc-secures-fda-clearance-for-healthcares-first-comprehensive-foundation-model-ai/",
       "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253578",
       "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K201020.pdf",
-      "https://fda.innolitics.com/device/K190072"
+      "https://fda.innolitics.com/device/K190072",
+      "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252970",
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252970.pdf",
+      "https://www.aidoc.com/about/news/reif-moller-will-be-the-first-in-europe-to-commercially-deploy-aidocs-care-abdomen-chest-ct-triage-solutions/"
     ],
-    "notes": "The vendor reports mean sensitivity of 97% and specificity of 98% for the 11 indications in its pivotal study. These are vendor-reported figures.",
-    "last_verified": "2026-10-18",
+    "notes": "The vendor reports mean sensitivity of 97% and specificity of 98% for the 11 K252970 indications in its pivotal study. These are vendor-reported figures; check FDA's K252970 summary for per-finding results. Like all CADt tools, it reorders the radiology worklist and does not diagnose.",
+    "last_verified": "2026-11-30",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -1224,7 +1240,7 @@
   {
     "slug": "gleamer-boneview",
     "name": "BoneView",
-    "company": "Gleamer",
+    "company": "Gleamer (part of RadNet's DeepHealth since Mar 2026)",
     "url": "https://www.gleamer.ai",
     "category": "imaging-triage",
     "tagline": "Fracture-detection aid for X-rays that highlights suspected fractures for the reading clinician.",
@@ -1247,10 +1263,11 @@
     ],
     "sources": [
       "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K222176",
-      "https://interventionalnews.com/boneview-ai-detect-fractures/"
+      "https://interventionalnews.com/boneview-ai-detect-fractures/",
+      "https://www.radnet.com/newsroom/press-releases/radnet-acquires-gleamer-making-radnet-s-deephealth-the-largest-provider-of-radiology-clinical-ai-solutions-worldwide"
     ],
-    "notes": "",
-    "last_verified": "2026-10-18",
+    "notes": "RadNet acquired Gleamer on Mar 2, 2026 and folded it into DeepHealth; Gleamer's chest X-ray product is now sold as DeepHealth Chest XRay (listed separately). Confirm the current US product name and support channel with DeepHealth.",
+    "last_verified": "2026-11-30",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -1277,7 +1294,8 @@
     "tagline": "Head CT triage for ICH, mass effect, midline shift and cranial fracture; separate chest X-ray triage product.",
     "features": [
       "qER: triage of non-contrast adult head CT",
-      "qXR-PTX-PE: pneumothorax and pleural effusion triage on CXR"
+      "qXR-PTX-PE: pneumothorax and pleural effusion triage on CXR",
+      "Nov 29, 2026 (RSNA): new agentic qTrack care-coordination platform that routes follow-up tasks after AI findings or signed reports; AI report drafting for chest X-ray shown as investigational (not FDA cleared, not for sale in the US)"
     ],
     "ehr_integrations": [
       "PACS; EHR specifics Unknown"
@@ -1285,15 +1303,18 @@
     "pricing": "Not publicly stated",
     "hipaa_baa": "Unknown",
     "fda_status": "qER FDA 510(k) K200921 (June 17, 2020); qXR-PTX-PE K230899 (Aug 22, 2023)",
-    "ed_specific_vendor_claims": [],
+    "ed_specific_vendor_claims": [
+      "Vendor says it holds 40 FDA-cleared findings and works with 20+ US health systems across 250+ hospitals (Nov 29, 2026)"
+    ],
     "studies": [],
     "sources": [
       "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K200921",
       "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230899.pdf",
-      "https://www.qure.ai/us/regulatory-and-privacy"
+      "https://www.qure.ai/us/regulatory-and-privacy",
+      "https://www.prnewswire.com/news-releases/qureai-unveils-next-generation-care-coordination-platform-and-new-ai-reporting-capability-at-rsna-2026-302952143.html"
     ],
     "notes": "",
-    "last_verified": "2026-10-18",
+    "last_verified": "2026-11-30",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -2567,6 +2588,109 @@
     ],
     "notes": "Taiwan-based vendor with 15 US FDA clearances (company figure, Aug 2026). No named US hospital deployments found. A 3.4-minute processing time matters for an appendicitis worklist, less so for a time-critical finding. Bought by health systems, not individual clinicians.",
     "last_verified": "2026-11-23",
+    "ed_criteria": {
+      "interruptions": "Not yet evaluated",
+      "multi_patient": "Not yet evaluated",
+      "noisy_environment": "Not yet evaluated",
+      "trauma_resus": "Not yet evaluated",
+      "ehr_fit": "Not yet evaluated",
+      "privacy_baa": "Not yet evaluated",
+      "pricing_value": "Not yet evaluated",
+      "evidence": "Not yet evaluated"
+    },
+    "physician_review": null,
+    "ratings": null,
+    "sponsored": false,
+    "affiliate_link": null,
+    "free_tier": false,
+    "fda_authorized": true
+  },
+  {
+    "slug": "epic-ai-charting",
+    "name": "Epic AI Charting (Art)",
+    "company": "Epic",
+    "url": "https://www.epic.com/software/art/",
+    "category": "ambient-documentation",
+    "tagline": "Epic's built-in ambient scribe: listens to the encounter, drafts the note and queues orders inside the Epic chart, including in the ED.",
+    "features": [
+      "Listens during the visit, drafts the clinician's note and queues up suggested orders for review and signing (released Feb 2026)",
+      "Epic lists 'Draft Notes & Queue Orders in Inpatient & ED' and an AI summary of a patient's problems for ED providers among Art features",
+      "Voice commands to restructure current and future notes (e.g. HPI as bullets)",
+      "Part of Art, Epic's AI for clinicians (chart summaries, cited answers about the patient)"
+    ],
+    "ehr_integrations": [
+      "Epic only (native; no separate integration)"
+    ],
+    "pricing": "Not publicly stated (licensed through Epic by the health system)",
+    "hipaa_baa": "Unknown (runs inside the health system's Epic agreement; confirm with your organization)",
+    "fda_status": "None found (documentation tool)",
+    "ed_specific_vendor_claims": [
+      "FMOL Health (LA/MS) says it was the first health system in the world to use Chart with Art in emergency departments and is rolling it out to ED and outpatient clinicians across 10 hospitals (May 2026)",
+      "Epic reported about a 26% reduction in after-hours documentation time among early adopters (per TechTarget, Feb 2026; vendor-reported)"
+    ],
+    "studies": [],
+    "sources": [
+      "https://www.epic.com/software/art/",
+      "https://www.epic.com/epic/post/epic-ai-charting-rolls-out-alongside-an-expanding-set-of-built-in-ai-capabilities/",
+      "https://www.techtarget.com/searchhealthit/news/366638795/Epics-AI-Charting-goes-live",
+      "https://jacksonadvocateonline.com/first-in-class-fmol-health-brings-chart-with-art-implementation-to-scale-launches-world-first-use-cases/",
+      "https://www.hcinnovationgroup.com/analytics-ai/generative-ai/article/55421410/ambient-scribes-making-inroads-in-the-emergency-department"
+    ],
+    "notes": "Not something an individual clinician can buy; it depends on whether your Epic organization has turned it on. Memorial Hermann plans an ED head-to-head of Chart with Art vs Ambience (Nov 2026). No published ED accuracy or time-savings study found.",
+    "last_verified": "2026-11-30",
+    "ed_criteria": {
+      "interruptions": "Not yet evaluated",
+      "multi_patient": "Not yet evaluated",
+      "noisy_environment": "Not yet evaluated",
+      "trauma_resus": "Not yet evaluated",
+      "ehr_fit": "Not yet evaluated",
+      "privacy_baa": "Not yet evaluated",
+      "pricing_value": "Not yet evaluated",
+      "evidence": "Not yet evaluated"
+    },
+    "physician_review": null,
+    "ratings": null,
+    "sponsored": false,
+    "affiliate_link": null,
+    "free_tier": false,
+    "fda_authorized": false
+  },
+  {
+    "slug": "deephealth-chest-xray",
+    "name": "DeepHealth Chest XRay (formerly ChestView)",
+    "company": "DeepHealth (RadNet); manufactured by Gleamer",
+    "url": "https://deephealth.com/news-articles/deephealth-receives-fda-clearance-for-next-generation-chest-xray-ai-solution-built-on-a-proprietary-foundation-model/",
+    "category": "imaging-triage",
+    "tagline": "Chest X-ray detection aid that boxes suspected nodules, consolidation, mediastinal/hilar and pleural-space abnormalities (incl. pneumothorax) for radiologists and EM physicians.",
+    "features": [
+      "Concurrent reading aid (CADe) on frontal and lateral adult chest X-rays; labels boxes as nodule, consolidation, mediastinum/hila abnormality or pleural space abnormality (e.g. pneumothorax, effusion)",
+      "FDA-labeled intended users are radiologists and emergency medicine physicians",
+      "Outputs a DICOM overlay to PACS; shows 'NO CHESTVIEW ROI' or 'OUT OF SCOPE' when nothing is found or the study can't be processed",
+      "Version 1.1 moved to a vision foundation model backbone; cleared with a PCCP for future retraining"
+    ],
+    "ehr_integrations": [
+      "PACS (cloud processing); EHR specifics Unknown"
+    ],
+    "pricing": "Not publicly stated",
+    "hipaa_baa": "Unknown",
+    "fda_status": "FDA 510(k) K252486 (ChestView US 1.1, Sept 9, 2026), Class II, regulation 892.2070, product code MYN, with PCCP; predicate ChestView US 1.0 (K241620)",
+    "ed_specific_vendor_claims": [
+      "Showcased by DeepHealth at RSNA 2026 (Nov 29) as FDA-cleared acute-care chest X-ray AI"
+    ],
+    "studies": [
+      {
+        "title": "FDA 510(k) summary: standalone study on 3,837 chest X-rays. Exam-level AUC 0.966 pleural space abnormality, 0.958 consolidation, 0.921 nodule, 0.899 mediastinum/hila. Sensitivity (high-sensitivity operating point) 0.910, 0.853, 0.804, 0.693; specificity (high-specificity operating point) 0.967, 0.981, 0.984, 0.994. No clinical (reader) study for v1.1",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252486.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252486.pdf",
+      "https://deephealth.com/news-articles/deephealth-receives-fda-clearance-for-next-generation-chest-xray-ai-solution-built-on-a-proprietary-foundation-model/",
+      "https://deephealth.com/press-releases/deephealth-showcases-one-intelligent-experience-at-rsna-2026/",
+      "https://www.radnet.com/newsroom/press-releases/radnet-acquires-gleamer-making-radnet-s-deephealth-the-largest-provider-of-radiology-clinical-ai-solutions-worldwide"
+    ],
+    "notes": "A detection aid, not a triage/worklist tool: it marks the image for whoever is reading it. Pleural space abnormality is one combined label, so it doesn't call pneumothorax separately from effusion. Sensitivity and specificity above are at different operating points, so they can't be read as a pair. Bought by health systems or radiology groups.",
+    "last_verified": "2026-11-30",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
