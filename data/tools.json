@@ -473,7 +473,8 @@
     "features": [
       "Note templates (SOAP, H&P, consults, procedure summaries, dictation) plus custom templates",
       "Works with Doximity Dialer visits and Doximity Ask",
-      "Copy/send note to the chart; EHR-integrated at some health systems that buy Doximity's AI suite (e.g. NewYork-Presbyterian)"
+      "Copy/send note to the chart; EHR-integrated at some health systems that buy Doximity's AI suite (e.g. NewYork-Presbyterian)",
+      "PayerProof (launched Dec 9, 2026, free): checks a note against published coverage policies of nine insurers/benefit managers (incl. BCBS, Cigna, CVS/Aetna, Anthem, EviCore, Humana, Medicare/Advantage, Molina, UnitedHealth) to flag missing prior-authorization elements; each suggestion links to the policy language and the physician accepts or rejects it"
     ],
     "ehr_integrations": [
       "Integrated into NewYork-Presbyterian's EHR workflow (with Doximity Ask; reported Nov 2026); otherwise copy into chart"
@@ -486,10 +487,11 @@
     "sources": [
       "https://www.doximity.com/clinicians/scribe",
       "https://support.doximity.com/hc/en-us/articles/55409797170451-How-To-Use-Doximity-Scribe",
-      "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-expands-clinical-ai-footprint-more-190-health-systems"
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-expands-clinical-ai-footprint-more-190-health-systems",
+      "https://investors.doximity.com/news/news-details/2026/Doximity-Launches-PayerProof-to-Streamline-Prior-Authorization-for-Physicians-and-Patients/default.aspx"
     ],
-    "notes": "",
-    "last_verified": "2026-11-09",
+    "notes": "PayerProof is a prior-authorization feature, mostly outpatient-oriented; no ED-specific claim made by the vendor. Vendor says its Clinical AI Suite is deployed across 190+ health systems.",
+    "last_verified": "2026-12-14",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -963,14 +965,15 @@
     "tagline": "Handheld 12-lead ECG system (single cable, five electrodes) with KAI 12L AI determinations.",
     "features": [
       "12-lead ECG from five electrodes on one cable",
-      "KAI 12L AI: 39 cardiac determinations as of January 2026"
+      "KAI 12L AI: 39 cardiac determinations as of January 2026",
+      "Acquires 4 leads from 5 electrodes on one cable and synthesizes the other chest leads (per FDA summary K262940); EMS configuration defaults to lead set I, II, V2, V4"
     ],
     "ehr_integrations": [
       "Unknown"
     ],
     "pricing": "Not publicly stated",
     "hipaa_baa": "Unknown",
-    "fda_status": "FDA-cleared; January 2026 clearance expanded KAI 12L to 39 determinations; Special 510(k) K262940 (Kardia 12L System, Nov 18, 2026, product code DPS), which AliveCor says clears Kardia 12L for use in Emergency Medical Services",
+    "fda_status": "FDA-cleared; January 2026 clearance expanded KAI 12L to 39 determinations; Special 510(k) K262940 (Kardia 12L System, Nov 18, 2026, product code DPS). The FDA summary (posted by Dec 14, 2026) describes the device as 'Impala' and its 'EMS' configuration; indications cover use by healthcare professionals or trained personnel in healthcare facilities and in acute settings, adults 18+, prescription use",
     "ed_specific_vendor_claims": [
       "AliveCor says the Nov 2026 clearance lets EMS crews record a 12-lead ECG on a pocket-sized device and transmit it from the field before arrival (AliveCor on X, Nov 19, 2026; vendor claim)"
     ],
@@ -979,10 +982,11 @@
       "https://alivecor.com/products/kardia12l",
       "https://alivecor.com/press/press_release/alivecor-announces-fda-clearance-new-cardiac-determinations-kardia-12l-ecg-system",
       "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262940",
-      "https://x.com/AliveCor/status/2123460596972888297"
+      "https://x.com/AliveCor/status/2123460596972888297",
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262940.pdf"
     ],
-    "notes": "The FDA summary for K262940 was not posted as of Dec 7, 2026, so the exact EMS wording of the indications is unconfirmed. No prehospital accuracy study found.",
-    "last_verified": "2026-12-07",
+    "notes": "Per the FDA summary the device records four leads (I, II, V2, V4 or I, II, V1, V4) and derives the rest; four chest leads (V1 or V2, V3, V5, V6) are machine-learning synthesized, 'not intended for diagnostic use', may miss findings limited to those leads, and the device is contraindicated for ruling out conditions that depend on them (e.g. certain ischemia/infarcts, Brugada). Automated analysis is provisional until a qualified physician reviews it. Special 510(k): no new clinical testing was required or conducted; the lead-synthesis model was trained on about 110,000 Mayo Clinic ECGs (1985 to 2010). No prehospital accuracy study found.",
+    "last_verified": "2026-12-14",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -1169,19 +1173,23 @@
       "Rapid ICH: suspected hemorrhage on non-contrast CT",
       "Rapid NCCT Stroke: combined ICH and LVO triage on NCCT",
       "Lumina 3D head and neck CTA reconstruction",
-      "Rapid Aortic Dissection A and B: computer-aided triage and notification (CADt) for suspected aortic dissection, FDA 510(k) K262882 (Nov 23, 2026)"
+      "Rapid Aortic Dissection A and B: computer-aided triage and notification (CADt) for suspected ascending (type A) or descending (type B) aortic dissection on contrast-enhanced chest, abdomen and pelvis CT (CTA/CECT) in adults; FDA 510(k) K262882 (Nov 23, 2026); sends notifications with compressed preview images and does not alter or replace the original images"
     ],
     "ehr_integrations": [
       "PACS; EHR specifics Unknown"
     ],
     "pricing": "Not publicly stated (enterprise)",
     "hipaa_baa": "Unknown",
-    "fda_status": "FDA 510(k) clearances incl. K262882 (Rapid Aortic Dissection A and B, Nov 23, 2026, product code QAS, with PCCP per Innolitics), K262301 (Rapid ICH v4.0, Oct 9, 2026, product code QAS), K221248 (2022) and K222884 (2023); Lumina 3D cleared Feb 2025",
+    "fda_status": "FDA 510(k) clearances incl. K262882 (Rapid Aortic Dissection A and B, Nov 23, 2026, product code QAS, class II, 21 CFR 892.2080, predicate Rapid VO K261085, with PCCP), K262301 (Rapid ICH v4.0, Oct 9, 2026, product code QAS), K221248 (2022) and K222884 (2023); Lumina 3D cleared Feb 2025",
     "ed_specific_vendor_claims": [],
     "studies": [
       {
         "title": "DUEL (AJNR, online Nov 19, 2026): single comprehensive stroke center, 1,523 consecutive code-stroke CTAs run through RapidAI and Viz.ai in parallel, June 2022 to June 2024 (147 ICA/M1 LVOs). LVO detected: RapidAI 98% vs Viz.ai 73%; correct negatives 94% vs 91%. Viz.ai processed 90% of cases vs >99% for RapidAI; among cases both processed, sensitivity 98% vs 78%. Retrospective; radiologists were not blinded to AI output",
         "url": "https://www.ajnr.org/content/early/2026/11/19/ajnr.A9418"
+      },
+      {
+        "title": "FDA 510(k) summary K262882 (standalone, retrospective): 483 test cases (103 type A, 113 type B, 267 normal). Type A sensitivity 92.2% (95% CI 85.4 to 96.0), specificity 97.9% (95.9 to 98.9); type B sensitivity 90.3% (83.4 to 94.5), specificity 96.5% (94.1 to 97.9); median processing time 27.3 s. Scanners: GE, Philips, Siemens, Toshiba/Canon; 79% US sites",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262882.pdf"
       }
     ],
     "sources": [
@@ -1192,10 +1200,11 @@
       "https://www.rapidai.com/press-release/rapidai-secures-fda-clearance-for-groundbreaking-ai-3d-head-and-neck-cta-imaging-lumina-3d",
       "https://www.ajnr.org/content/early/2026/11/19/ajnr.A9418",
       "https://fda.innolitics.com/device/K262882",
-      "https://innolitics.com/articles/rsna-2026-radiology-ai-press-releases/"
+      "https://innolitics.com/articles/rsna-2026-radiology-ai-press-releases/",
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262882.pdf"
     ],
-    "notes": "No RapidAI press release or FDA summary for K262882 was public as of Dec 7, 2026, so the cleared population, CT protocol and performance are unknown; it is separate from the Rapid Aortic measurement/surveillance clearance announced Nov 2025.",
-    "last_verified": "2026-12-07",
+    "notes": "FDA posted the K262882 summary around Dec 10, 2026. Standalone testing only (no reader or outcomes study); exclusions listed include excessive motion and metal implants; the device is for triage, not diagnosis or rule-out. Separate from the Rapid Aortic measurement/surveillance clearance announced Nov 2025. No RapidAI press release for K262882 found as of Dec 14, 2026.",
+    "last_verified": "2026-12-14",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -1643,7 +1652,7 @@
     ],
     "pricing": "Not publicly stated",
     "hipaa_baa": "Unknown",
-    "fda_status": "FDA De Novo DEN230036 (April 2, 2024), Class II",
+    "fda_status": "FDA De Novo DEN230036 (April 2, 2024), Class II. FDA codified the device type as 21 CFR 880.6316, 'software device to aid in the prediction or diagnosis of sepsis' (class II with special controls), in a final order published Dec 9, 2026 (91 FR 80361); the order says it is for adjunctive use, not the sole determinant of sepsis status. Other sepsis software may now use it as a predicate",
     "ed_specific_vendor_claims": [],
     "studies": [
       {
@@ -1653,10 +1662,11 @@
     ],
     "sources": [
       "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN230036",
-      "https://prenosis.com/news/prenosis-announces-fda-de-novo-marketing-authorization-of-immunoscore/"
+      "https://prenosis.com/news/prenosis-announces-fda-de-novo-marketing-authorization-of-immunoscore/",
+      "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to"
     ],
-    "notes": "",
-    "last_verified": "2026-10-18",
+    "notes": "The Dec 2026 order is a classification codification of the 2024 De Novo, not a new clearance. Special controls require clinical validation on a representative population with reported sensitivity, specificity and predictive values, subgroup analyses, labeling and postmarket management.",
+    "last_verified": "2026-12-14",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -2332,12 +2342,16 @@
     ],
     "studies": [
       {
+        "title": "FDA 510(k) summary K260436 (retrospective, single US academic center, natural prevalence 13.9% low LVEF, N=45,007; 16.2% ED encounters): sensitivity 82.8% (95% CI 81.8 to 83.7), specificity 89.5% (89.2 to 89.8), PPV 55.9%, NPV 97.0% at 13.9% prevalence, AUC 0.940. At an assumed 5% prevalence, PPV 29.3% and NPV 99.0% (FDA summary). Second cohort: 3,060 ECGs from 72 sites, case-enriched, AUC 0.935. Sensitivity was lower and specificity higher in younger patients, and performance varied with bundle branch block, atrial fibrillation/flutter and prior MI/heart failure",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260436.pdf"
+      },
+      {
         "title": "Interethnic validation of ECG image analysis software for detecting LV dysfunction in an ED population (Clin Exp Emerg Med, 2025; 22,599 MIMIC-IV ED visits; AUC about 0.91 for LVEF <40% vs 0.74 for NT-proBNP; studies the ECG Buddy app, not necessarily the exact cleared device)",
         "url": "https://ceemjournal.org/journal/view.php?number=605"
       }
     ],
-    "notes": "ARPI (called ALP in Korean coverage) says it plans to work with US institutions and partners on adoption; no US deployment or pricing announced as of Nov 2026.",
-    "last_verified": "2026-12-07",
+    "notes": "Per the FDA summary the device is contraindicated in congenital heart disease affecting ventricular function and in implanted pacemaker or paced rhythm, and performance may vary in left bundle branch block, known heart failure or prior MI. A 'Low LVEF Not Detected' result does not rule out further non-invasive evaluation. ARPI (called ALP in Korean coverage) says it plans to work with US institutions and partners; no US deployment or pricing announced as of Dec 14, 2026.",
+    "last_verified": "2026-12-14",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -2364,11 +2378,12 @@
       "Analyzes 12-lead ECGs for findings associated with reduced LVEF (per vendor)",
       "Reference information to prompt follow-up testing such as echo; not a standalone diagnostic (per vendor)"
     ],
-    "fda_status": "FDA 510(k) K260436 (received Feb 11, 2026; decision Nov 6, 2026), Class II, product code QYE (reduced ejection fraction ML-based notification software). FDA summary still not posted as of Dec 7, 2026",
+    "fda_status": "FDA 510(k) K260436 (received Feb 11, 2026; decision Nov 6, 2026), Class II, product code QYE (cardiovascular machine learning-based notification software, 21 CFR 870.2380). Indicated to aid in screening for LVEF 40% or less in adults 18+ at risk for low LVEF, for use by licensed physicians reviewing 12-lead ECGs from outpatient clinic, inpatient ward or emergency department; adjunctive, not stand-alone. FDA summary posted Dec 10, 2026",
     "sources": [
       "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260436",
       "https://dbr.donga.com/kfocus/view/en/article_no/3930",
-      "https://ceemjournal.org/journal/view.php?number=605"
+      "https://ceemjournal.org/journal/view.php?number=605",
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260436.pdf"
     ]
   },
   {
@@ -2552,19 +2567,26 @@
     ],
     "pricing": "Not publicly stated",
     "hipaa_baa": "Unknown",
-    "fda_status": "FDA 510(k) K262765 (decision Nov 12, 2026), Class II, regulation 892.2080, product codes QAS/QFM, with a Predetermined Change Control Plan. FDA summary still not posted as of Dec 7, 2026",
+    "fda_status": "FDA 510(k) K262765 (decision Nov 12, 2026), Class II, regulation 892.2080, product codes QAS/QFM, predicate a2z-Unified-Triage (K252366), with a Predetermined Change Control Plan. FDA summary posted around Dec 10, 2026. Indicated for adults 22+ on abdominopelvic CT with or without IV contrast",
     "ed_specific_vendor_claims": [
       "DeepHealth (RadNet) will offer a2z's three FDA-cleared abdomen-pelvis CT triage devices in the US (announced Dec 1, 2026); a2z's report-drafting product (a2z-Drafter) is CE-marked for Europe only and not FDA cleared"
     ],
-    "studies": [],
+    "studies": [
+      {
+        "title": "FDA 510(k) summary K262765 (standalone): 678 analyzed abdominopelvic CTs (721 reference-standard cases before exclusions; 2+1 radiologist reference standard). Per-finding AUC 0.972 to 0.998. Examples (95% CI): pneumothorax sensitivity 97.0% (89.6 to 99.2), specificity 87.7% (84.8 to 90.1) at the balanced point; moderate or large layering pleural effusion 98.6% / 88.0%; aortic aneurysm 5 cm or larger 100% / 98.4% (balanced); bowel perforation 95.7% / 86.5%; non-sacral pelvic fracture 93.7% / 89.4%",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262765.pdf"
+      }
+    ],
     "sources": [
       "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262765",
       "https://www.businesswire.com/news/home/20261119132513/en/a2z-Radiology-AI-Expands-Acute-Care-Suite-with-Third-FDA-Cleared-Device",
       "https://www.diagnosticimaging.com/view/fda-emerging-ai-triage-software-nine-findings-abdominopelvic-ct",
-      "https://www.businesswire.com/news/home/20261201244823/en/"
+      "https://www.businesswire.com/news/home/20261201244823/en/",
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262765.pdf",
+      "https://innolitics.com/fda-updates/2026-12/"
     ],
-    "notes": "Announced Nov 19, 2026. No performance numbers public until FDA posts the summary. Bought by health systems or radiology groups, not individual clinicians.",
-    "last_verified": "2026-12-07",
+    "notes": "Standalone testing only (no reader or outcomes study); test cohort was enriched with positives. Each finding was validated at one or more operating points (balanced, high-specificity or sensitivity-biased) and a finding not flagged is not a negative result. Technical processing time per FDA summary: mean 134.8 s, median 109.1 s, 95th percentile 270.8 s (excludes deployment overhead). Announced Nov 19, 2026. Bought by health systems or radiology groups, not individual clinicians. Separately, FDA cleared a2z-Head-Triage (K262771, decision Dec 4, 2026; head CT triage); its summary was not posted as of Dec 14, 2026.",
+    "last_verified": "2026-12-14",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -2773,6 +2795,59 @@
     ],
     "notes": "Of the 30 AI models, only some are FDA cleared; the vendor says six clearances cover automated measurements. Teichholz from PLAX assumes normal LV geometry, so treat PLAX EF with caution in regional wall-motion abnormality. Excluding AI failures from the FDA test set means real-world 'no result' rates are unknown. No ED-specific study found.",
     "last_verified": "2026-12-07",
+    "ed_criteria": {
+      "interruptions": "Not yet evaluated",
+      "multi_patient": "Not yet evaluated",
+      "noisy_environment": "Not yet evaluated",
+      "trauma_resus": "Not yet evaluated",
+      "ehr_fit": "Not yet evaluated",
+      "privacy_baa": "Not yet evaluated",
+      "pricing_value": "Not yet evaluated",
+      "evidence": "Not yet evaluated"
+    },
+    "physician_review": null,
+    "ratings": null,
+    "sponsored": false,
+    "affiliate_link": null,
+    "free_tier": false,
+    "fda_authorized": true
+  },
+  {
+    "slug": "aisap-pocus",
+    "name": "AISAP (POCUS-OS: Cardio and Abdomen)",
+    "company": "AISAP",
+    "url": "https://www.aisap.ai",
+    "category": "pocus-ai",
+    "tagline": "Cloud/on-prem POCUS platform that runs FDA-cleared AI on ultrasound images from existing devices (cardiac measurements; new abdominal organ measurements) and drafts structured reports.",
+    "features": [
+      "AISAP Cardio (FDA 510(k) K234141): AI cardiac POCUS analysis (vendor announcement Aug 22, 2024)",
+      "AISAP Abdomen (FDA 510(k) K262719, Nov 23, 2026): automated measurements on previously acquired adult abdominal ultrasound: aorta transverse diameter, kidney length, gallbladder length/width/wall thickness, spleen length, bladder width/depth/height (volume estimation), shown with measurement overlays the clinician edits and approves",
+      "POCUS-OS platform (vendor): works with any point-of-care ultrasound device, a dedicated cloud or on-premise PACS, structured reports for user approval and EMR delivery, QA/accreditation tools"
+    ],
+    "ehr_integrations": [
+      "Vendor says finalized reports are sent to the EMR and that it integrates with any PACS/EMR; specific EHRs Unknown"
+    ],
+    "pricing": "Not publicly stated",
+    "hipaa_baa": "Unknown",
+    "fda_status": "AISAP Abdomen: FDA 510(k) K262719 (decision Nov 23, 2026), Class II, product code QIH (automated radiological image processing software, 21 CFR 892.2050), predicate Aidoc BriefCase-Quantification M-Aorta (K242203), with a Predetermined Change Control Plan; adults only. AISAP Cardio: K234141 (named as a reference device in the K262719 summary)",
+    "ed_specific_vendor_claims": [
+      "Vendor markets AISAP for ED cardiac POCUS (vendor case-study pages, e.g. 'AI-Powered POCUS in the ED'); vendor testimonials include an emergency physician. The FDA Abdomen summary does not state an ED-specific indication; development data included 350 POCUS exams from Sheba's emergency and internal medicine departments"
+    ],
+    "studies": [
+      {
+        "title": "FDA 510(k) summary K262719 (standalone): 534 adult abdominal ultrasound cases from 4 sites (2 US, 2 Israel; 71% US), 4 scanner makers (SonoSite, Mindray, Philips, GE), acquired by physicians (81%) and sonographers (19%); ground truth was the mean of 3 radiologists. Device met the pre-specified accuracy criterion (MAE within 20% of mean expert value) for 10 of 11 measurements; gallbladder wall thickness narrowly missed (upper CI 0.11 cm vs 0.10 cm criterion). Example MAE: abdominal aorta diameter 0.17 cm (inter-radiologist 0.30), kidney length 0.55 to 0.64 cm (inter-radiologist 0.41 to 0.50), bladder width 0.71 cm (0.58)",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262719.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.aisap.ai",
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262719.pdf",
+      "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262719",
+      "https://www.businesswire.com/news/home/20240822701346/en/AISAPs-CARDIO-AI-powered-Point-of-Care-Ultrasound-Diagnostic-Assessment-Software-Receives-FDA-Clearance",
+      "https://www.aisap.ai/resources/transforming-ed-with-ai-pocus-case-study"
+    ],
+    "notes": "Abdomen measurements are post-acquisition, on images already scanned with other cleared ultrasound systems; the device is not validated for detecting or characterizing focal lesions or post-surgical anatomy (e.g. post-AAA repair) and is not for AAA rupture-risk assessment. Overall subgroup performance was consistent in 94.6% of measurement-by-subgroup combinations. No ED-specific accuracy study found; AAA measurement is the most ED-relevant output. Cardio clearance details were not independently re-verified from the FDA summary this week.",
+    "last_verified": "2026-12-14",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
