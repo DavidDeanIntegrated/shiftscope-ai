@@ -12,7 +12,8 @@
       "Speech models detect specialty, language and multiple speakers (per vendor)",
       "Linked clinical evidence including UpToDate inside the Abridge activity (per hospital tip sheet)",
       "Abridge Assistant (in-chart clinical Q&A) now cites a health system's own care pathways via Local Pathways (opt-in, Nov 12, 2026); Abridge's example is a febrile young infant in the ED",
-      "Cochrane systematic reviews and Cochrane Clinical Answers licensed from Wiley for the Assistant; free Assistant for 108,000 clinicians at NACHC community health centers (HLTH, Nov 2026)"
+      "Cochrane systematic reviews and Cochrane Clinical Answers licensed from Wiley for the Assistant; free Assistant for 108,000 clinicians at NACHC community health centers (HLTH, Nov 2026)",
+      "Abridge Desktop (announced Dec 7, 2026; covered Dec 15): combines traditional handheld-mic dictation directly into EHR fields with ambient AI notes and Abridge Assistant on desktop (co-developed with WVU Medicine; no ED-specific claim)"
     ],
     "ehr_integrations": [
       "Epic (ASAP module in Haiku and Hyperspace; SmartLinks)"
@@ -27,7 +28,12 @@
       "UT System enterprise-wide agreement (Oct 8, 2026) via UT REAL Health AI; the 2025 UT pilot included outpatient, inpatient and emergency department settings (vendor announcement)",
       "Assistant adopted across 300+ enterprise health systems and used at 75+ VA medical centers (vendor figures, Nov 2026)"
     ],
-    "studies": [],
+    "studies": [
+      {
+        "citation": "Dorr DA et al. Rapid comparative evaluation of 2 ambient artificial intelligence applications in a learning health system. JAMIA (online Nov 24, 2026). OHSU 90-day crossover of Abridge vs Nabla across 100 providers and 16,479 encounters (not ED-specific): both tied at 76% simulated note element accuracy with minimal harm risk; Abridge scored higher on usability (78.5 vs 73) and was preferred 3:1 over Nabla; scribes were used in 35.7% of encounters and total EHR time fell ~5 min/day (NPS 53).",
+        "url": "https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocag192/9121314"
+      }
+    ],
     "sources": [
       "https://www.abridge.com/blog/inside-for-emergency-medicine-announcement",
       "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-offers-generative-ai-tool-emergency-medicine-emory-healthcare-johns",
@@ -35,10 +41,13 @@
       "https://support.abridge.com/hc/en-us/articles/30235172323731-Send-an-Abridge-Note-Into-Epic",
       "https://www.abridge.com/press-release/ut-health-enterprise-wide",
       "https://www.abridge.com/press-release/local-pathways-abridge-assistant",
-      "https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/"
+      "https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/",
+      "https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocag192/9121314",
+      "https://www.abridge.com/press-release/abridge-dictation-assistant-desktop",
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool"
     ],
     "notes": "",
-    "last_verified": "2026-11-23",
+    "last_verified": "2026-12-21",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -289,15 +298,21 @@
     "hipaa_baa": "Unknown",
     "fda_status": "None found (documentation tool)",
     "ed_specific_vendor_claims": [],
-    "studies": [],
+    "studies": [
+      {
+        "citation": "Dorr DA et al. Rapid comparative evaluation of 2 ambient artificial intelligence applications in a learning health system. JAMIA (online Nov 24, 2026). OHSU 90-day crossover of Abridge vs Nabla across 100 providers and 16,479 encounters (not ED-specific): Nabla tied Abridge at 76% simulated note element accuracy with minimal harm risk, but had lower usability (73 vs 78.5), higher ASR error rates and 1:3 clinician preference vs Abridge; overall scribe use was 35.7% of encounters with ~5 min/day less EHR time.",
+        "url": "https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocag192/9121314"
+      }
+    ],
     "sources": [
       "https://www.nabla.com/ehr",
       "https://help.nabla.com/en/categories/137474",
       "https://docs.nabla.com/guides/ehr-integration",
-      "https://healthtechnologynet.com/2026/10/15/nabla-integrates-with-openevidence-to-deliver-clinical-evidence-at-the-point-of-care/"
+      "https://healthtechnologynet.com/2026/10/15/nabla-integrates-with-openevidence-to-deliver-clinical-evidence-at-the-point-of-care/",
+      "https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocag192/9121314"
     ],
     "notes": "Vendor-reported: over 125,000 clinicians across 190 health systems and provider groups, 35+ languages (Oct 2026 release).",
-    "last_verified": "2026-10-19",
+    "last_verified": "2026-12-21",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -2040,7 +2055,7 @@
     "features": [
       "Flags suspected positives on abdominopelvic CT, with or without IV contrast, in adults 22 and older",
       "Sept 2026 clearance covers 10 findings: obstructing ureteral stone, hydroureter, retroperitoneal hematoma, large-volume ascites, acute appendicitis, abscess, hemoperitoneum or complex free fluid, and splenic, hepatic and renal traumatic injury",
-      "Company says its suite now covers 26 findings across three FDA-cleared devices, including a2z-Omni-Triage (Nov 2026)",
+      "Part of a2z Radiology AI's five-device CT triage portfolio covering 38 findings across head, chest, abdomen and pelvis CT (updated Dec 15, 2026 after Head and Chest clearances)",
       "Works alongside the radiologist's read; does not replace interpretation"
     ],
     "ehr_integrations": [
@@ -2058,10 +2073,11 @@
       "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-radiology-ai-triage-tool-check-10-additional-findings-ct-scans",
       "https://a2zradiology.ai/",
       "https://www.businesswire.com/news/home/20261119132513/en/a2z-Radiology-AI-Expands-Acute-Care-Suite-with-Third-FDA-Cleared-Device",
-      "https://www.businesswire.com/news/home/20261201244823/en/"
+      "https://www.businesswire.com/news/home/20261201244823/en/",
+      "https://www.businesswire.com/news/home/20261215948416/en/"
     ],
     "notes": "Bought by health systems or radiology groups, not individual clinicians.",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-21",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -2583,10 +2599,106 @@
       "https://www.diagnosticimaging.com/view/fda-emerging-ai-triage-software-nine-findings-abdominopelvic-ct",
       "https://www.businesswire.com/news/home/20261201244823/en/",
       "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262765.pdf",
-      "https://innolitics.com/fda-updates/2026-12/"
+      "https://innolitics.com/fda-updates/2026-12/",
+      "https://www.businesswire.com/news/home/20261215948416/en/"
     ],
-    "notes": "Standalone testing only (no reader or outcomes study); test cohort was enriched with positives. Each finding was validated at one or more operating points (balanced, high-specificity or sensitivity-biased) and a finding not flagged is not a negative result. Technical processing time per FDA summary: mean 134.8 s, median 109.1 s, 95th percentile 270.8 s (excludes deployment overhead). Announced Nov 19, 2026. Bought by health systems or radiology groups, not individual clinicians. Separately, FDA cleared a2z-Head-Triage (K262771, decision Dec 4, 2026; head CT triage); its summary was not posted as of Dec 14, 2026.",
-    "last_verified": "2026-12-14",
+    "notes": "Standalone testing only (no reader or outcomes study); test cohort was enriched with positives. Each finding was validated at one or more operating points (balanced, high-specificity or sensitivity-biased) and a finding not flagged is not a negative result. Technical processing time per FDA summary: mean 134.8 s, median 109.1 s, 95th percentile 270.8 s (excludes deployment overhead). Announced Nov 19, 2026. Bought by health systems or radiology groups, not individual clinicians. On Dec 15, 2026 a2z announced clearances for a2z-Head-Triage (K262771, 8 head CT findings) and a2z-Chest-Triage (K262768, 4 chest CT findings), bringing its portfolio to 5 devices covering 38 findings; neither new summary PDF was posted as of Dec 21, 2026.",
+    "last_verified": "2026-12-21",
+    "ed_criteria": {
+      "interruptions": "Not yet evaluated",
+      "multi_patient": "Not yet evaluated",
+      "noisy_environment": "Not yet evaluated",
+      "trauma_resus": "Not yet evaluated",
+      "ehr_fit": "Not yet evaluated",
+      "privacy_baa": "Not yet evaluated",
+      "pricing_value": "Not yet evaluated",
+      "evidence": "Not yet evaluated"
+    },
+    "physician_review": null,
+    "ratings": null,
+    "sponsored": false,
+    "affiliate_link": null,
+    "free_tier": false,
+    "fda_authorized": true
+  },
+  {
+    "slug": "a2z-head-triage",
+    "name": "a2z-Head-Triage",
+    "company": "a2z Radiology AI",
+    "url": "https://a2zradiology.ai/",
+    "category": "imaging-triage",
+    "tagline": "Head CT triage that flags eight suspected acute findings — including four hemorrhage subtypes, midline shift, hydrocephalus, pneumocephalus and orbital fracture — for prioritized reading.",
+    "features": [
+      "Flags eight suspected findings on adult (22+) head CT, with or without IV contrast: intraparenchymal hemorrhage, subarachnoid hemorrhage, subdural hematoma, intraventricular hemorrhage, midline shift, obstructive hydrocephalus, pneumocephalus and orbital fracture",
+      "Part of a2z Radiology AI's five-device CT triage portfolio covering 38 findings across head, chest, abdomen and pelvis CT (announced Dec 15, 2026)",
+      "Works in parallel with standard radiology interpretation to prioritize the reading worklist; not intended to provide a diagnosis"
+    ],
+    "ehr_integrations": [
+      "PACS / radiology worklist; EHR specifics Unknown"
+    ],
+    "pricing": "Not publicly stated",
+    "hipaa_baa": "Unknown",
+    "fda_status": "FDA 510(k) K262771 (cleared Dec 4, 2026; announced Dec 15, 2026), Class II, product code QAS (21 CFR 892.2080, Traditional 510(k)); FDA summary PDF not yet posted as of Dec 21, 2026",
+    "ed_specific_vendor_claims": [
+      "Company states the tool flags suspected urgent head CT findings for prioritized reading wherever a CT is performed, from the emergency department to outpatient centers"
+    ],
+    "studies": [],
+    "sources": [
+      "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262771",
+      "https://www.businesswire.com/news/home/20261215948416/en/",
+      "https://www.diagnosticimaging.com/view/fda-new-ai-software-head-chest-ct-triage",
+      "https://innolitics.com/fda-updates/2026-12/",
+      "https://a2zradiology.ai/"
+    ],
+    "notes": "FDA 510(k) summary PDF (K262771.pdf) was not yet posted on accessdata.fda.gov as of Dec 21, 2026, so per-finding sensitivity, specificity, cohort size and processing times are not yet publicly verifiable. Works alongside the radiologist's read; a missing flag does not rule out acute pathology. Bought by health systems or radiology groups, not individual clinicians.",
+    "last_verified": "2026-12-21",
+    "ed_criteria": {
+      "interruptions": "Not yet evaluated",
+      "multi_patient": "Not yet evaluated",
+      "noisy_environment": "Not yet evaluated",
+      "trauma_resus": "Not yet evaluated",
+      "ehr_fit": "Not yet evaluated",
+      "privacy_baa": "Not yet evaluated",
+      "pricing_value": "Not yet evaluated",
+      "evidence": "Not yet evaluated"
+    },
+    "physician_review": null,
+    "ratings": null,
+    "sponsored": false,
+    "affiliate_link": null,
+    "free_tier": false,
+    "fda_authorized": true
+  },
+  {
+    "slug": "a2z-chest-triage",
+    "name": "a2z-Chest-Triage",
+    "company": "a2z Radiology AI",
+    "url": "https://a2zradiology.ai/",
+    "category": "imaging-triage",
+    "tagline": "Chest CT triage that flags four suspected urgent findings — pneumothorax, pneumomediastinum, and moderate or larger pleural and pericardial effusions — for prioritized reading.",
+    "features": [
+      "Flags four suspected findings on adult (22+) chest CT, with or without IV contrast: pneumothorax, pneumomediastinum, moderate or larger pleural effusion and moderate or larger pericardial effusion",
+      "Part of a2z Radiology AI's five-device CT triage portfolio covering 38 findings across head, chest, abdomen and pelvis CT (announced Dec 15, 2026)",
+      "Works in parallel with standard radiology interpretation to prioritize the reading worklist; not intended to provide a diagnosis"
+    ],
+    "ehr_integrations": [
+      "PACS / radiology worklist; EHR specifics Unknown"
+    ],
+    "pricing": "Not publicly stated",
+    "hipaa_baa": "Unknown",
+    "fda_status": "FDA 510(k) K262768 (cleared Dec 10, 2026; announced Dec 15, 2026), Class II, product code QFM (21 CFR 892.2080, Traditional 510(k)), Predetermined Change Control Plan (PCCP) authorized; FDA summary PDF not yet posted as of Dec 21, 2026",
+    "ed_specific_vendor_claims": [
+      "Company states the tool flags suspected urgent chest CT findings for prioritized reading wherever a CT is performed, from the emergency department to outpatient centers"
+    ],
+    "studies": [],
+    "sources": [
+      "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262768",
+      "https://www.businesswire.com/news/home/20261215948416/en/",
+      "https://www.diagnosticimaging.com/view/fda-new-ai-software-head-chest-ct-triage",
+      "https://a2zradiology.ai/"
+    ],
+    "notes": "FDA 510(k) summary PDF (K262768.pdf) was not yet posted on accessdata.fda.gov as of Dec 21, 2026, so per-finding sensitivity, specificity, cohort size and processing times are not yet publicly verifiable. Works alongside the radiologist's read; a missing flag does not rule out acute pathology. Bought by health systems or radiology groups, not individual clinicians.",
+    "last_verified": "2026-12-21",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
