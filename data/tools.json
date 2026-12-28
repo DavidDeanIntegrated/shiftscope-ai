@@ -742,7 +742,8 @@
     "features": [
       "Clinical questions answered in the Doximity app (vendor calls it a 'workflow assistant')",
       "Connected with Doximity Scribe and Dialer",
-      "UpToDate answers (from UpToDate's 13,000 topics) shown alongside Ask's AI answer for clinicians at health systems licensing both, rolling out 'in the coming weeks' from Oct 20, 2026",
+      "UpToDate Expert AI access alongside Ask answers: initially launched Oct 20, 2026 for joint-subscriber health systems, expanded Dec 21, 2026 via a trial program opening UpToDate Expert AI to all Doximity Ask users (began rolling out early Dec 2026)",
+      "Expanded Wolters Kluwer journal integration (announced Dec 21, 2026, rolling out in coming weeks): incorporates peer-reviewed research from dozens of Wolters Kluwer and medical society journals (including ASCO, ASA, AAN and ASN) into Ask answers with citations",
       "DoseCheck (launched Oct 29, 2026): free deterministic check of each AI-generated medication dose against Doximity's structured drug database (RxIndex, based on FDA labeling, guidelines and literature); verified doses get a green badge linking to the source",
       "Patient context (rolling out; UC San Diego Health among the first): ingests EHR charts, labs and history for patient-specific answers, per Doximity's Nov 2026 earnings call"
     ],
@@ -763,10 +764,12 @@
       "https://www.fiercehealthcare.com/ai-and-machine-learning/openevidence-doximity-reach-settlement-contentious-ai-lawsuit",
       "https://blog.doximity.com/articles/over-2-of-llm-doses-are-wrong-some-can-be-lethal",
       "https://www.healthcaredive.com/news/popular-ai-models-get-medication-doses-wrong-some-dangerously-doximity/873207/",
-      "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-expands-clinical-ai-footprint-more-190-health-systems"
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-expands-clinical-ai-footprint-more-190-health-systems",
+      "https://www.wolterskluwer.com/en/news/doximity-wolters-kluwer-expand-partnership-uptodate-ask-answers",
+      "https://www.fiercehealthcare.com/ai-and-machine-learning/doximity-wolters-kluwer-ink-expanded-partnership-ask-uptodate-integration"
     ],
-    "notes": "The OpenEvidence v. Doximity lawsuit was dismissed with prejudice on Oct 16, 2026 after a settlement in principle; each side bears its own costs and other terms were not disclosed (Fierce Healthcare). On Oct 20, 2026 Doximity and Wolters Kluwer announced UpToDate content inside Ask. Doximity's own Oct 29, 2026 analysis (vendor research, not peer reviewed) reported that nine 2026 LLMs got at least 2.3% of doses wrong across 8,000+ dosing questions, and that DoseCheck's dosing findings were correct 99.9% of the time. As of the Nov 2026 earnings call, more than 190 health systems had bought Doximity's AI suite, and Doximity said it's opening API access to its clinical AI.",
-    "last_verified": "2026-11-09",
+    "notes": "The OpenEvidence v. Doximity lawsuit was dismissed with prejudice on Oct 16, 2026 after a settlement in principle; each side bears its own costs and other terms were not disclosed (Fierce Healthcare). On Oct 20, 2026 Doximity and Wolters Kluwer announced UpToDate content inside Ask for joint-subscriber systems; on Dec 21, 2026 they expanded the multi-year partnership to bring dozens of Wolters Kluwer and society journals into Ask citations and open trial access to UpToDate Expert AI for all Ask users. Doximity's own Oct 29, 2026 analysis (vendor research, not peer reviewed) reported that nine 2026 LLMs got at least 2.3% of doses wrong across 8,000+ dosing questions, and that DoseCheck's dosing findings were correct 99.9% of the time. More than 190 US hospital systems have deployed Doximity's AI tools, including Ask.",
+    "last_verified": "2026-12-28",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -794,11 +797,11 @@
     "features": [
       "Conversational, cited answers grounded in UpToDate content",
       "AI drug-dosing guidance added in 2026 (per news coverage)",
-      "Embedded in partner platforms: Suki Ask (Oct 2026), Doximity Ask (Oct 2026) and Viz.ai One (announced Nov 16, 2026)"
+      "Embedded in partner platforms: Suki Ask (Oct 2026), Doximity Ask (Oct 2026; expanded Dec 21, 2026 with trial access for all Doximity Ask users) and Viz.ai One (announced Nov 16, 2026)"
     ],
     "ehr_integrations": [
       "Institutional deployments; available inside Suki's Ask feature (first product integration of the UpToDate Expert AI API, Oct 2026) across Epic, Oracle Health, athenahealth and MEDITECH",
-      "Coming to Doximity Ask for clinicians at health systems using both Doximity and UpToDate (announced Oct 20, 2026; rollout in the coming weeks)"
+      "Available inside Doximity Ask: initially for health systems licensing both (Oct 20, 2026), expanded Dec 21, 2026 to include trial access for all Ask users (began rolling out early Dec 2026)"
     ],
     "pricing": "Via institutional and individual UpToDate subscriptions; Not publicly stated",
     "hipaa_baa": "Unknown",
@@ -811,10 +814,11 @@
       "https://www.fiercehealthcare.com/ai-and-machine-learning/wolters-kluwer-rolls-out-gen-ai-version-uptodate-clinical-decision-support",
       "https://www.wolterskluwer.com/en/news/suki-ask-clinical-decision-support-uptodate-expert-ai",
       "https://www.wolterskluwer.com/en/news/doximity-wolters-kluwer-uptodate-doximity-ask",
-      "https://www.businesswire.com/news/home/20261116693879/en/Viz.ai-and-Wolters-Kluwer-Partner-to-Unite-Patient-Identification-Care-Coordination-and-UpToDate-Clinical-Evidence-on-a-Single-Platform"
+      "https://www.businesswire.com/news/home/20261116693879/en/Viz.ai-and-Wolters-Kluwer-Partner-to-Unite-Patient-Identification-Care-Coordination-and-UpToDate-Clinical-Evidence-on-a-Single-Platform",
+      "https://www.wolterskluwer.com/en/news/doximity-wolters-kluwer-expand-partnership-uptodate-ask-answers"
     ],
     "notes": "Launched September 2025; reported at about 2,500 US hospitals and health systems by August 2026.",
-    "last_verified": "2026-11-16",
+    "last_verified": "2026-12-28",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
@@ -2717,6 +2721,51 @@
     "fda_authorized": true
   },
   {
+    "slug": "orion-cxr-pleurascan-triage",
+    "name": "Orion CXR PleuraScan Triage (v1.0)",
+    "company": "mlHealth 360",
+    "url": "https://mlhealth360.com/",
+    "category": "imaging-triage",
+    "tagline": "Chest X-ray triage software that flags suspected pneumothorax and pleural effusion in adult studies for prioritized radiology worklist review.",
+    "features": [
+      "Flags suspected pneumothorax and pleural effusion on adult (22+) chest X-rays (frontal and lateral views, across 8 X-ray scanner manufacturers per vendor)",
+      "Highlights flagged studies in the radiologist's worklist for prioritized review; does not alter original images and is not intended as a standalone diagnostic device",
+      "mlHealth 360's second US FDA 510(k)-cleared radiology triage tool, alongside Scaida BrainCT-ICH (K250694) for head CT intracranial hemorrhage triage"
+    ],
+    "ehr_integrations": [
+      "Integrates with existing hospital PACS and RIS (vendor); EHR specifics Unknown"
+    ],
+    "pricing": "Not publicly stated",
+    "hipaa_baa": "Unknown",
+    "fda_status": "FDA 510(k) K261577 (cleared Dec 10, 2026; announced Dec 22, 2026), Class II, product code QFM (21 CFR 892.2080, Traditional 510(k)); adults 22+; FDA summary PDF not yet posted as of Dec 28, 2026",
+    "ed_specific_vendor_claims": [],
+    "studies": [],
+    "sources": [
+      "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261577",
+      "https://mlhealth360.com/",
+      "https://www.healthcareexecutive.in/blog/healthtech-company",
+      "https://ehealth.eletsonline.com/2026/12/mlhealth-360-fda-radiology-triage/"
+    ],
+    "notes": "FDA 510(k) summary PDF (K261577.pdf) was not yet posted on accessdata.fda.gov as of Dec 28, 2026, so sensitivity, specificity, cohort size and processing times are not yet publicly verifiable. Vendor reports validation on US multi-institution chest X-ray datasets reviewed by US board-certified radiologists. Works alongside the radiologist's read; a missing flag does not rule out acute pathology. Bought by health systems or radiology groups, not individual clinicians.",
+    "last_verified": "2026-12-28",
+    "ed_criteria": {
+      "interruptions": "Not yet evaluated",
+      "multi_patient": "Not yet evaluated",
+      "noisy_environment": "Not yet evaluated",
+      "trauma_resus": "Not yet evaluated",
+      "ehr_fit": "Not yet evaluated",
+      "privacy_baa": "Not yet evaluated",
+      "pricing_value": "Not yet evaluated",
+      "evidence": "Not yet evaluated"
+    },
+    "physician_review": null,
+    "ratings": null,
+    "sponsored": false,
+    "affiliate_link": null,
+    "free_tier": false,
+    "fda_authorized": true
+  },
+  {
     "slug": "efai-appendicitis",
     "name": "EFAI ERSUITE CT Appendicitis",
     "company": "Ever Fortune.AI (EFAI)",
@@ -2932,7 +2981,7 @@
     "category": "pocus-ai",
     "tagline": "Cloud/on-prem POCUS platform that runs FDA-cleared AI on ultrasound images from existing devices (cardiac measurements; new abdominal organ measurements) and drafts structured reports.",
     "features": [
-      "AISAP Cardio (FDA 510(k) K234141): AI cardiac POCUS analysis (vendor announcement Aug 22, 2024)",
+      "AISAP Cardio V1.0 (FDA 510(k) K234141, Aug 1, 2024): automated adult cardiac POCUS analysis for valvular pathology (MR, TR, AR, AS) and measurements of LVEF, LV/RV dimensions, RV FAC, atrial areas, ascending aorta diameter and IVC diameter (not validated for congenital heart disease, intracardiac lesions such as thrombi/vegetations/tumors, prosthetic valves or VADs)",
       "AISAP Abdomen (FDA 510(k) K262719, Nov 23, 2026): automated measurements on previously acquired adult abdominal ultrasound: aorta transverse diameter, kidney length, gallbladder length/width/wall thickness, spleen length, bladder width/depth/height (volume estimation), shown with measurement overlays the clinician edits and approves",
       "POCUS-OS platform (vendor): works with any point-of-care ultrasound device, a dedicated cloud or on-premise PACS, structured reports for user approval and EMR delivery, QA/accreditation tools"
     ],
@@ -2941,7 +2990,7 @@
     ],
     "pricing": "Not publicly stated",
     "hipaa_baa": "Unknown",
-    "fda_status": "AISAP Abdomen: FDA 510(k) K262719 (decision Nov 23, 2026), Class II, product code QIH (automated radiological image processing software, 21 CFR 892.2050), predicate Aidoc BriefCase-Quantification M-Aorta (K242203), with a Predetermined Change Control Plan; adults only. AISAP Cardio: K234141 (named as a reference device in the K262719 summary)",
+    "fda_status": "AISAP Abdomen: FDA 510(k) K262719 (decision Nov 23, 2026), Class II, product code QIH (automated radiological image processing software, 21 CFR 892.2050), predicate Aidoc BriefCase-Quantification M-Aorta (K242203), with a Predetermined Change Control Plan; adults only. AISAP Cardio V1.0: FDA 510(k) K234141 (decision Aug 1, 2024), Class II, product code POK (21 CFR 892.2060); adults only.",
     "ed_specific_vendor_claims": [
       "Vendor markets AISAP for ED cardiac POCUS (vendor case-study pages, e.g. 'AI-Powered POCUS in the ED'); vendor testimonials include an emergency physician. The FDA Abdomen summary does not state an ED-specific indication; development data included 350 POCUS exams from Sheba's emergency and internal medicine departments"
     ],
@@ -2949,6 +2998,10 @@
       {
         "title": "FDA 510(k) summary K262719 (standalone): 534 adult abdominal ultrasound cases from 4 sites (2 US, 2 Israel; 71% US), 4 scanner makers (SonoSite, Mindray, Philips, GE), acquired by physicians (81%) and sonographers (19%); ground truth was the mean of 3 radiologists. Device met the pre-specified accuracy criterion (MAE within 20% of mean expert value) for 10 of 11 measurements; gallbladder wall thickness narrowly missed (upper CI 0.11 cm vs 0.10 cm criterion). Example MAE: abdominal aorta diameter 0.17 cm (inter-radiologist 0.30), kidney length 0.55 to 0.64 cm (inter-radiologist 0.41 to 0.50), bladder width 0.71 cm (0.58)",
         "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262719.pdf"
+      },
+      {
+        "title": "FDA 510(k) summary K234141 (AISAP Cardio V1.0): standalone measurement study (200 cases vs 3 US board-certified cardiologists) reported LVEF RMSE 6.20% (95% CI 5.57 to 6.83) and IVC max diameter RMSE 0.25 cm (95% CI 0.20 to 0.29); standalone valvular pathology study (329 cases) reported AUC 0.975 (MR), 0.969 (AS), 0.993 (AR) and 0.973 (TR); clinical reader study (260 cases) showed aided AUC 0.963 (MR), 0.937 (TR), 0.947 (AR) and 0.925 (AS)",
+        "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K234141.pdf"
       }
     ],
     "sources": [
@@ -2956,10 +3009,12 @@
       "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262719.pdf",
       "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262719",
       "https://www.businesswire.com/news/home/20240822701346/en/AISAPs-CARDIO-AI-powered-Point-of-Care-Ultrasound-Diagnostic-Assessment-Software-Receives-FDA-Clearance",
-      "https://www.aisap.ai/resources/transforming-ed-with-ai-pocus-case-study"
+      "https://www.aisap.ai/resources/transforming-ed-with-ai-pocus-case-study",
+      "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K234141.pdf",
+      "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K234141"
     ],
     "notes": "Abdomen measurements are post-acquisition, on images already scanned with other cleared ultrasound systems; the device is not validated for detecting or characterizing focal lesions or post-surgical anatomy (e.g. post-AAA repair) and is not for AAA rupture-risk assessment. Overall subgroup performance was consistent in 94.6% of measurement-by-subgroup combinations. No ED-specific accuracy study found; AAA measurement is the most ED-relevant output. Cardio clearance details were not independently re-verified from the FDA summary this week.",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-28",
     "ed_criteria": {
       "interruptions": "Not yet evaluated",
       "multi_patient": "Not yet evaluated",
